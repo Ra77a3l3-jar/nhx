@@ -9,16 +9,16 @@
 }:
 buildHelixPluginWithNative (finalAttrs: {
   pname = "nrepl.hx";
-  version = "0.7.0";
+  version = "0.7.6";
 
   src = fetchFromGitHub {
     owner = "waddie";
     repo = finalAttrs.pname;
     tag = "v${finalAttrs.version}";
-    hash = "sha256-X1YbnVgw50wM45SvMrFMmOrYnU1kEJbcBU09JvONQk8=";
+    hash = "sha256-pJUep6tGMdku3/jotV0j4w2g3TIh19YNTDvJNlZI3dQ=";
   };
 
-  cargoHash = "sha256-G3Rybk5e0ybiTCGw+P0Pd0oid4btQV1As9ze7q+XiL0=";
+  cargoHash = "sha256-ra3wFicUJ4yUnQ+kBRD7NleenNEbTkfZLw8JIeNYwOA=";
 
   pluginDependencies = [
     repl-ui

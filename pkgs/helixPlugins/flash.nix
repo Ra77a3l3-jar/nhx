@@ -5,15 +5,15 @@
 }:
 buildHelixPlugin (finalAttrs: {
   pname = "flash.hx";
-  version = "0-unstable-2025-11-14";
+  version = "0-unstable-2026-11-26";
   cogName = "flash";
   updateVersion = "branch";
 
   src = fetchFromGitHub {
     owner = "shybovycha";
     repo = finalAttrs.pname;
-    rev = "94ec40289f80333f0430b97312137cc5cd4c4f24";
-    hash = "sha256-yxKgzoAbwsAUSZ3f8cNoDjC2u9TFMbRWHeJFGeq7inQ=";
+    rev = "6e4e6e1ffdb7d1f7312b9c6d0ac335cbaccfdc60";
+    hash = "sha256-Z5YvcnQYkeHYYL0JVoQFsQMhBThmcxaWLKqYbUk3ATs=";
   };
 
   meta = {
